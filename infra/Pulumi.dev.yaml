@@ -1,0 +1,3 @@
+config:
+  php-publications:db_admin_password:
+    secure: AAABAE9XDFMjGGJPnv3yooRiA4TGpGdzSboMtppzV7AC0DdSvhHQ9Mx8/rVg9ZBL
